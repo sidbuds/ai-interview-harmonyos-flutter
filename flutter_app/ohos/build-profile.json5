@@ -1,0 +1,59 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\21906\\.ohos\\config\\default_ohos_f4iOAxSwt4Dsw9YQAbBBv6YigUSFGMEjjPA21nT301w=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A054148CFDCB76A0CCFD1CC0BE549FBCB3E1EA5B3653B189752340129949FB3EA411D8C31B741",
+          "profile": "C:\\Users\\21906\\.ohos\\config\\default_ohos_f4iOAxSwt4Dsw9YQAbBBv6YigUSFGMEjjPA21nT301w=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\21906\\.ohos\\config\\default_ohos_f4iOAxSwt4Dsw9YQAbBBv6YigUSFGMEjjPA21nT301w=.p12",
+          "storePassword": "0000001A5BB840C70A8CECAF02FFD7370FC03F584B6B92BAAE9DE9C77E3FCD9C9090132C2BE5ACC927DA"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.0.0(12)",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "profile"
+      },
+      {
+        "name": "release"
+      }
+    ],
+    "capabilities": [
+      {
+        "bundleName": "com.example.ai_interview_assistant",
+        "config": []
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
